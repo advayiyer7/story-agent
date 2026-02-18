@@ -3,6 +3,7 @@ import { generateText } from 'ai';
 import { tool } from 'ai';
 import { z } from 'zod';
 import * as fs from 'fs';
+
 import * as path from 'path';
 
 const storytool=tool({
@@ -14,6 +15,7 @@ const storytool=tool({
     const location = path.join('./stories', filename);
     return fs.readFileSync(location, 'utf-8');
   },
+    
 });
 
 const result = await generateText({
