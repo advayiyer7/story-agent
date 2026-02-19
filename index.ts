@@ -15,7 +15,6 @@ const storytool=tool({
     const location = path.join('./stories', filename);
     return fs.readFileSync(location, 'utf-8');
   },
-    
 });
 
 const result = await generateText({
